@@ -1,0 +1,3 @@
+C:/Users/USER/Desktop/4enRaya/build/CMakeFiles/4enRaya.dir
+C:/Users/USER/Desktop/4enRaya/build/CMakeFiles/edit_cache.dir
+C:/Users/USER/Desktop/4enRaya/build/CMakeFiles/rebuild_cache.dir
